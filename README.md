@@ -9,9 +9,10 @@
   <a href="https://github.com/rayanakarthikeyan?tab=repositories"><img src="./assets/code.svg" height="36" alt="Repositories"></a>
 </p>
 
-<p align="center"><strong>Open to internships in applied AI, backend, and full-stack engineering.</strong></p>
-
-I’m Karthikeyan, a computer science student at **IIT Patna** and **KGRCET**. I build AI tools that let people check the source behind an answer, and backend services that keep working through unreliable connections.
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/intro-mobile.svg">
+  <img width="100%" src="./assets/intro.svg" alt="Open to internships in applied AI, backend and full-stack engineering. I’m Karthikeyan, a computer science student at IIT Patna and KGRCET. I build AI tools that cite their sources and backend services that keep working on unreliable networks.">
+</picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/focus-mobile.svg">
