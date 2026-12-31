@@ -1,19 +1,29 @@
-# Rayana Karthikeyan
+<p align="center">
+  <img src="./assets/profile-contours.svg" width="100%" alt="Rayana Karthikeyan · Applied AI and backend engineering">
+</p>
 
-**Applied AI & backend engineering** · Hyderabad, India
+<p align="center">
+  <a href="https://rayanakarthikeyan.vercel.app/"><strong>Visit my portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/rayanakarthikeyan">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/rayanakarthikeyan?tab=repositories">Browse my code</a>
+</p>
 
-I build software for the moment someone asks, “Where did that answer come from?” In a document workflow, that means letting a reviewer trace an extracted value to the page it came from, correct it, and resume processing from the last checkpoint.
+## “Where did that answer come from?”
 
-[Portfolio](https://rayanakarthikeyan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rayanakarthikeyan) · [Browse my code](https://github.com/rayanakarthikeyan?tab=repositories)
+That’s the question I design for. When an AI system reads a document, I want someone to be able to open the source page, check the extracted value, and correct it. If processing stops halfway through, the next run should pick up from the last checkpoint.
 
-### How I build
+### At my workbench
 
-- **Make AI output checkable.** I work with OCR and retrieval in Python and FastAPI, keep the source alongside the result, and test changes against known examples.
-- **Plan for the second attempt.** When a device loses its connection, I keep its data locally in SQLite until the server confirms receipt. Stable IDs let it retry without recording the same event twice.
-- **Test the whole workflow.** I connect React and TypeScript interfaces to APIs and test what each user can see, what they can change, and what happens when a request fails.
+| What I build for | How I approach it |
+| --- | --- |
+| **Answers you can check** | I link OCR and retrieval results to their sources and test changes against known examples in Python and FastAPI. |
+| **Connections that drop** | I keep records in SQLite until the server acknowledges them. Each record keeps the same ID across retries so it only gets counted once. |
+| **Interfaces that handle failure** | I follow a task from its React screen through the API to PostgreSQL, testing permissions and what the user sees when a request fails. |
 
-### Currently
+### Right now
 
-I study computer science at IIT Patna and KGRCET. In my internship, I build NestJS services backed by PostgreSQL and Next.js interfaces with role-based access.
+I’m a computer science student in **Hyderabad**, studying at **IIT Patna** and **KGRCET**. In my internship, I build NestJS services and Next.js interfaces with role-based access.
 
-I’m looking for an internship in applied AI, backend, or full-stack engineering. If your team is working on document intelligence, retrieval, or reliable data systems, I’d be glad to talk. [Connect on LinkedIn](https://www.linkedin.com/in/rayanakarthikeyan).
+**Open to internships** in applied AI, backend, and full-stack engineering. If your team works on document intelligence or reliable data systems, [let’s talk on LinkedIn ↗](https://www.linkedin.com/in/rayanakarthikeyan).
