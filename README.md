@@ -11,23 +11,18 @@
 
 <p align="center"><strong>Open to internships in applied AI, backend, and full-stack engineering.</strong></p>
 
-I’m Karthikeyan, a computer science student at **IIT Patna** and **KGRCET**. I like building AI tools that let people check the answer. When a model reads a number from a document, I want the person reviewing it to see the exact spot on the page, fix a mistake, and keep going.
+I’m Karthikeyan, a computer science student at **IIT Patna** and **KGRCET**. I build AI applications, Python APIs, and interfaces for people who need to check the results.
 
-## Where I’ve worked
+## Engineering focus
 
-**KGRCET** &nbsp; · &nbsp; AI Software Developer Intern  
-I lead a **five-person team** building an accreditation platform. I work on who can access each record, how staff enter data, and how those records become reports.
+**Document intelligence**  
+When a model extracts a value from a document, the reviewer should be able to jump straight to the source, correct the value, and see what changed.
 
-**Infosys Springboard** &nbsp; · &nbsp; Project Intern  
-I worked with a data scientist and a multidisciplinary team to build and test a learning agent with LangChain and Gemini.
+**Reliable backends**  
+I design for dropped connections and interrupted jobs. Local queues keep data safe, stable IDs prevent duplicate writes, and checkpoints let processing resume.
 
-**CBIT** &nbsp; · &nbsp; Research Intern  
-I paired handwriting recognition with a medical abbreviation dictionary so readers could see clinical shorthand expanded into full terms.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/honors-mobile.svg">
-  <img width="100%" src="./assets/honors.svg" alt="First place in BrainByte at MGIT and Web-A-Thon at Vardhaman College of Engineering. 98.08 percentile in Naukri Young Turks 2025.">
-</picture>
+**Full-stack development**  
+I build React interfaces alongside the APIs they use. I pay particular attention to permissions, how errors appear on screen, and how people can recover their work.
 
 ## Engineering toolkit
 
