@@ -1,71 +1,55 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hyderabad-mobile.svg">
+  <img width="100%" src="./assets/hyderabad.svg" alt="Rayana Karthikeyan, Hyderabad, India. Applied AI, backend and full-stack engineering.">
+</picture>
 
-<h1>Rayana Karthikeyan</h1>
-
-<a href="https://rayanakarthikeyan.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;pause=1200&amp;color=6366F1&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Applied+AI+%7C+Backend+%7C+Full+Stack;Python+%26+FastAPI+Applications;React+%26+TypeScript+Interfaces" alt="Applied AI, backend services, and full-stack interfaces" />
-</a>
-
-<p><strong>Computer Science undergraduate building AI applications, Python APIs, and full-stack interfaces.</strong></p>
-
-<p>
-  <a href="https://rayanakarthikeyan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit my portfolio" /></a>
-  <a href="https://www.linkedin.com/in/rayanakarthikeyan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="https://github.com/rayanakarthikeyan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories" /></a>
+<p align="center">
+  <a href="https://rayanakarthikeyan.vercel.app/"><img src="./assets/portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rayanakarthikeyan"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
+  <a href="https://github.com/rayanakarthikeyan?tab=repositories"><img src="./assets/code.svg" height="36" alt="Repositories"></a>
 </p>
 
-</div>
+<p align="center"><strong>Open to internships in applied AI, backend, and full-stack engineering.</strong></p>
 
-**Seeking:** Applied AI Intern, AI Software Engineer Intern, Backend AI Intern, and Full Stack AI Intern roles.
+I’m Karthikeyan, a computer science student at **IIT Patna** and **KGRCET**. I like building AI tools that let people check the answer. When a model reads a number from a document, I want the person reviewing it to see the exact spot on the page, fix a mistake, and keep going.
 
-I am based in Hyderabad and study Computer Science at IIT Patna and KGRCET. My current internship includes NestJS/PostgreSQL services, Next.js interfaces, and role-based workflows. My projects connect model integration with backend reliability and interfaces people can use to review results.
+## Where I’ve worked
 
----
+**KGRCET** &nbsp; · &nbsp; AI Software Developer Intern  
+I lead a **five-person team** building an accreditation platform. I work on who can access each record, how staff enter data, and how those records become reports.
 
-### Engineering focus
+**Infosys Springboard** &nbsp; · &nbsp; Project Intern  
+I worked with a data scientist and a multidisciplinary team to build and test a learning agent with LangChain and Gemini.
 
-- **Applied AI:** integrate OCR, retrieval, model APIs, and structured workflows while retaining evidence for review.
-- **Backend:** build Python/FastAPI and Node.js/NestJS services with validation, durable state, and explicit access rules.
-- **Full stack:** connect React/TypeScript interfaces to APIs and databases, then verify the workflow across those boundaries.
+**CBIT** &nbsp; · &nbsp; Research Intern  
+I paired handwriting recognition with a medical abbreviation dictionary so readers could see clinical shorthand expanded into full terms.
 
----
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/honors-mobile.svg">
+  <img width="100%" src="./assets/honors.svg" alt="First place in BrainByte at MGIT and Web-A-Thon at Vardhaman College of Engineering. 98.08 percentile in Naukri Young Turks 2025.">
+</picture>
 
-### Technical expertise
+## Engineering toolkit
 
-| Area | Tools and methods |
+<p align="center">
+  <img width="370" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,postgres,docker,git,github,linux&amp;perline=6" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, Git, GitHub and Linux">
+</p>
+
+| Area | Tools and techniques |
 | :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, SQL |
-| **Applications** | React, Next.js, FastAPI, NestJS, React Native, Expo |
-| **AI systems** | Retrieval-augmented generation, OCR, model evaluation, Model Context Protocol |
-| **Data and persistence** | PostgreSQL, SQLite, durable queues, transactional workflows |
-| **Delivery and verification** | Docker, GitHub Actions, automated tests, reproducible demos |
+| **Applied AI** | Python, OCR, retrieval-augmented generation, model evaluation |
+| **Backend** | FastAPI, NestJS, PostgreSQL, Prisma, SQLite |
+| **Interfaces** | TypeScript, React, Next.js, React Native, Expo |
+| **Reliability** | Offline queues, safe retries, automated tests, Docker, GitHub Actions |
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,postgres,docker,git,github,linux&amp;perline=6" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, Git, GitHub, and Linux" />
-</div>
+## GitHub activity
 
----
+<p align="center">
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rayanakarthikeyan&amp;theme=tokyonight" alt="GitHub activity statistics for Rayana Karthikeyan">
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rayanakarthikeyan&amp;theme=tokyonight" alt="Languages used across my public repositories">
+</p>
 
-### GitHub activity
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rayanakarthikeyan&amp;theme=tokyonight" alt="Public GitHub activity statistics" /></td>
-      <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rayanakarthikeyan&amp;theme=tokyonight" alt="Public repository language distribution" /></td>
-    </tr>
-  </table>
-</div>
-
----
-
-### Connect
-
-<div align="center">
-
-For applied AI, AI software engineering, backend AI, and full-stack AI internships. I would be glad to walk through the implementation and verification behind these projects.
-
-[![Explore my portfolio](https://img.shields.io/badge/Explore_Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://rayanakarthikeyan.vercel.app/)
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rayanakarthikeyan)
-
-</div>
+<p align="center">
+  <strong>Working on document AI or offline-first software?</strong><br>
+  I’d love to hear what you’re building. <a href="https://www.linkedin.com/in/rayanakarthikeyan">Message me on LinkedIn ↗</a>
+</p>
