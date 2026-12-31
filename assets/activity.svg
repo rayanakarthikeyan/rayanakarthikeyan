@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="88" viewBox="0 0 1100 88">
+<title>GitHub activity</title><style>
+@keyframes scan{0%,100%{transform:translateY(-14px)}50%{transform:translateY(14px)}}
+@keyframes dash{to{stroke-dashoffset:-420}}
+@keyframes glow{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes breathe{0%,100%{transform:scale(.82)}50%{transform:scale(1.16)}}
+@media(prefers-reduced-motion:no-preference){
+.scan{animation:scan 3.6s ease-in-out infinite}
+.slash{animation:glow 2.5s ease-in-out infinite}
+.beat{transform-box:fill-box;transform-origin:center;animation:breathe 1.7s ease-in-out infinite}
+.dash{animation:dash 7s linear infinite}
+.ring{animation:rotate 18s linear infinite}
+}
+</style>
+<defs><linearGradient id="band"><stop stop-color="#181937"/><stop offset=".63" stop-color="#272358"/><stop offset="1" stop-color="#4b3986"/></linearGradient><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#cac4f5" opacity=".36"/></pattern><clipPath id="mask"><rect width="100%" height="100%" rx="14"/></clipPath></defs>
+<g clip-path="url(#mask)"><rect width="100%" height="100%" fill="url(#band)"/><rect x="675" width="430" height="88" fill="url(#dots)" opacity="1"/>
+<g fill="none" stroke="#8af2e6" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(30 25)"><path d="M-3 21H8L14 4l9 31 6-14h13"/><circle cx="42" cy="21" r="4" fill="#77f3eb" stroke="none" class="beat"/></g>
+<text x="93" y="56" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-weight="bold" letter-spacing="-.8" font-size="36">GitHub activity</text>
+<g transform="translate(715 44) scale(1)" fill="none" stroke-width="2" stroke="#8681d8"><path d="M-20 0h74l10-8 14 20 21-37 20 46 16-21h44l23-12 23 12h138" opacity=".6"/><path class="dash" d="M-20 0h74l10-8 14 20 21-37 20 46 16-21h44l23-12 23 12h138" stroke="#73ffeb" stroke-dasharray="34 386" stroke-linecap="round"/><g transform="translate(230 0)"><path class="slash" style="animation-delay:-0s" d="M-59 -5v10" stroke="#85edee" stroke-width="5"/><path class="slash" style="animation-delay:-0.16s" d="M-49 -16v31" stroke="#c2a6fa" stroke-width="5"/><path class="slash" style="animation-delay:-0.32s" d="M-39 -25v50" stroke="#c2a6fa" stroke-width="5"/><path class="slash" style="animation-delay:-0.48s" d="M-29 -13v26" stroke="#85edee" stroke-width="5"/><path class="slash" style="animation-delay:-0.64s" d="M-19 -5v11" stroke="#c2a6fa" stroke-width="5"/><path class="slash" style="animation-delay:-0.8s" d="M-9 -18v37" stroke="#c2a6fa" stroke-width="5"/><path class="slash" style="animation-delay:-0.96s" d="M1 -24v48" stroke="#85edee" stroke-width="5"/><path class="slash" style="animation-delay:-1.12s" d="M11 -10v21" stroke="#c2a6fa" stroke-width="5"/><path class="slash" style="animation-delay:-1.28s" d="M21 -6v13" stroke="#c2a6fa" stroke-width="5"/><path class="slash" style="animation-delay:-1.44s" d="M31 -21v42" stroke="#85edee" stroke-width="5"/><path class="slash" style="animation-delay:-1.6s" d="M41 -23v45" stroke="#c2a6fa" stroke-width="5"/><path class="slash" style="animation-delay:-1.76s" d="M51 -8v16" stroke="#c2a6fa" stroke-width="5"/></g></g></g></svg>
