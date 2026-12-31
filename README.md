@@ -11,21 +11,17 @@
 
 <p align="center"><strong>Open to internships in applied AI, backend, and full-stack engineering.</strong></p>
 
-I’m Karthikeyan, a computer science student at **IIT Patna** and **KGRCET**. I build AI applications, Python APIs, and interfaces for people who need to check the results.
+I’m Karthikeyan, a computer science student at **IIT Patna** and **KGRCET**. I build AI tools that let people check the source behind an answer, and backend services that keep working through unreliable connections.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/focus-mobile.svg">
   <img width="100%" src="./assets/focus.svg" alt="Engineering focus">
 </picture>
 
-**Document intelligence**  
-When a model extracts a value from a document, the reviewer should be able to jump straight to the source, correct the value, and see what changed.
-
-**Reliable backends**  
-I design for dropped connections and interrupted jobs. Local queues keep data safe, stable IDs prevent duplicate writes, and checkpoints let processing resume.
-
-**Full-stack development**  
-I build React interfaces alongside the APIs they use. I pay particular attention to permissions, how errors appear on screen, and how people can recover their work.
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/engineering-mobile.svg">
+  <img width="100%" src="./assets/engineering.svg" alt="Applied AI for checking extracted values against the original page. Offline queues and safe retries to prevent duplicate records. React interfaces that help people recover from errors.">
+</picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/toolkit-mobile.svg">
@@ -34,15 +30,8 @@ I build React interfaces alongside the APIs they use. I pay particular attention
 
 <picture>
   <source media="(max-width: 660px)" srcset="./assets/skills-mobile.svg">
-  <img width="100%" src="./assets/skills.svg" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, Git, GitHub, Linux">
+  <img width="100%" src="./assets/skills.svg" alt="Applied AI with Python, OCR and retrieval. Backend with Node.js, FastAPI and PostgreSQL. Frontend with React, Next.js, TypeScript and JavaScript. DevOps with Docker, Git, GitHub and Linux.">
 </picture>
-
-| Area | Tools and techniques |
-| :--- | :--- |
-| **Applied AI** | Python, OCR, retrieval-augmented generation, model evaluation |
-| **Backend** | FastAPI, NestJS, PostgreSQL, Prisma, SQLite |
-| **Interfaces** | TypeScript, React, Next.js, React Native, Expo |
-| **Reliability** | Offline queues, safe retries, automated tests, Docker, GitHub Actions |
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg">
@@ -51,7 +40,7 @@ I build React interfaces alongside the APIs they use. I pay particular attention
 
 <picture>
   <source media="(max-width: 660px)" srcset="./assets/insights-mobile.svg">
-  <img width="100%" src="./assets/insights.svg" alt="GitHub contributions over the past year and primary languages of public, non-fork repositories">
+  <img width="100%" src="./assets/insights.svg" alt="Monthly GitHub contributions, current contribution streak and primary language percentages for public non-fork repositories with a detected language">
 </picture>
 
 <a href="https://www.linkedin.com/in/rayanakarthikeyan">
