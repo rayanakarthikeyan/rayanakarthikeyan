@@ -32,9 +32,10 @@ I build React interfaces alongside the APIs they use. I pay particular attention
   <img width="100%" src="./assets/toolkit.svg" alt="Engineering toolkit">
 </picture>
 
-<p align="center">
-  <img width="370" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,fastapi,postgres,docker,git,github,linux&amp;perline=6" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, Git, GitHub and Linux">
-</p>
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/skills-mobile.svg">
+  <img width="100%" src="./assets/skills.svg" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, Git, GitHub, Linux">
+</picture>
 
 | Area | Tools and techniques |
 | :--- | :--- |
@@ -48,10 +49,10 @@ I build React interfaces alongside the APIs they use. I pay particular attention
   <img width="100%" src="./assets/activity.svg" alt="GitHub activity">
 </picture>
 
-<p align="center">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rayanakarthikeyan&amp;theme=tokyonight" alt="GitHub activity statistics for Rayana Karthikeyan">
-  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rayanakarthikeyan&amp;theme=tokyonight" alt="Languages used across my public repositories">
-</p>
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/insights-mobile.svg">
+  <img width="100%" src="./assets/insights.svg" alt="GitHub contributions over the past year and primary languages of public, non-fork repositories">
+</picture>
 
 <a href="https://www.linkedin.com/in/rayanakarthikeyan">
 <picture>

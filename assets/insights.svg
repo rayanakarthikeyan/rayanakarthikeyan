@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="342" viewBox="0 0 1056 342" font-family="Arial,Helvetica,sans-serif">
+<title>175 contributions over the past year. Primary languages of public non-fork repositories with a detected language: Python 7, TypeScript 4, JavaScript 1.</title>
+<defs>
+<linearGradient id="night" x2=".82" y2="1"><stop stop-color="#101535"/><stop offset=".73" stop-color="#28235e"/><stop offset="1" stop-color="#523377"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#7ff3e4"/><stop offset="1" stop-color="#9982fe"/></linearGradient>
+</defs>
+<style>
+@keyframes rise{from{transform:scaleY(.08)}to{transform:scaleY(1)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes shine{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes reflect{from{transform:translateX(-6px);opacity:.35}to{transform:translateX(8px);opacity:.9}}
+@media(prefers-reduced-motion:no-preference){
+ .bar{transform-box:fill-box;transform-origin:center bottom;animation:rise 850ms cubic-bezier(.2,.7,.2,1) backwards}
+ .orbit{animation:orbit 15s linear infinite}
+ .star{animation:shine 4s ease-in-out infinite}
+ .water{animation:reflect 3.8s ease-in-out alternate infinite}
+}
+</style>
+<g><rect width="520" height="342" rx="22" fill="url(#night)"/>
+<path d="M32 84H488" stroke="#4d497c"/>
+<g fill="#fff1d4" opacity=".75"><circle cx="473" cy="48" r="2"/><circle cx="402" cy="34" r="1.8"/><circle cx="374" cy="50" r="1.2"/></g>
+<path class="star" fill="#ffd3a8" d="M446 18q-2 11-12 12 10 2 12 12 2-10 12-12-10-1-12-12Z"/>
+<path d="M0 313h32v-6h12v6h29v-9h18v9h27v-5h19v5h35v-10h27v10h35v-8h16v8h26v-5h31v5h24v-9h21v9h30v-7h19v7h23v-5h36v5h50v7H0Z" fill="#6554a0" opacity=".48"/>
+<g fill="#111635"><path d="M0 316H520V320Q520 342 498 342H22Q0 342 0 320Z"/><path d="M427 319v-42h7v17h32v-17h7v42h-14v-9q0-6-9-10-9 4-9 10v9Zm-2-40q0-6 5.5-10 5.5 4 5.5 10Zm39 0q0-6 5.5-10 5.5 4 5.5 10Z" fill-rule="evenodd"/></g>
+<path d="M426 285h9m30 0h9m-48 6h9m30 0h9" stroke="#141638" stroke-width="3"/>
+<path class="water" d="M396 323h62m-26 6h52m-60 6h22M33 328h102m-62 6h32m197-9h28" stroke="#e994ac" stroke-width="2" stroke-linecap="round" opacity=".7"/><text x="30" y="39" font-weight="700" font-size="29" fill="#fff" text-anchor="start">Contributions</text><text x="30" y="68" font-weight="400" font-size="20" fill="#c3c7f9" text-anchor="start">Past year · monthly totals</text><text x="30" y="137" font-weight="700" font-size="47" fill="#85f5e6" text-anchor="start">175</text><text x="488" y="132" font-weight="600" font-size="22" fill="#edeaff" text-anchor="end">24 active days</text><rect class="bar" x="36" y="231" width="24" height="6" rx="3" fill="url(#bar)" style="animation-delay:0ms"><title>2026-01 · 1</title></rect><text x="48" y="260" font-weight="400" font-size="18" fill="#d1d4f6" text-anchor="middle">Jan</text>
+<rect class="bar" x="74" y="235" width="24" height="2" rx="1" fill="#605d90" style="animation-delay:45ms"><title>2026-02 · 0</title></rect>
+<rect class="bar" x="112" y="235" width="24" height="2" rx="1" fill="#605d90" style="animation-delay:90ms"><title>2026-03 · 0</title></rect>
+<rect class="bar" x="150" y="235" width="24" height="2" rx="1" fill="#605d90" style="animation-delay:135ms"><title>2026-04 · 0</title></rect><text x="162" y="260" font-weight="400" font-size="18" fill="#d1d4f6" text-anchor="middle">Apr</text>
+<rect class="bar" x="188" y="235" width="24" height="2" rx="1" fill="#605d90" style="animation-delay:180ms"><title>2026-05 · 0</title></rect>
+<rect class="bar" x="226" y="235" width="24" height="2" rx="1" fill="#605d90" style="animation-delay:225ms"><title>2026-06 · 0</title></rect>
+<rect class="bar" x="264" y="235" width="24" height="2" rx="1" fill="#605d90" style="animation-delay:270ms"><title>2026-07 · 0</title></rect><text x="276" y="260" font-weight="400" font-size="18" fill="#d1d4f6" text-anchor="middle">Jul</text>
+<rect class="bar" x="302" y="195" width="24" height="42" rx="5" fill="url(#bar)" style="animation-delay:315ms"><title>2026-08 · 33</title></rect>
+<rect class="bar" x="340" y="206" width="24" height="31" rx="5" fill="url(#bar)" style="animation-delay:360ms"><title>2026-09 · 24</title></rect>
+<rect class="bar" x="378" y="156" width="24" height="81" rx="5" fill="url(#bar)" style="animation-delay:405ms"><title>2026-10 · 63</title></rect><text x="390" y="260" font-weight="400" font-size="18" fill="#d1d4f6" text-anchor="middle">Oct</text>
+<rect class="bar" x="416" y="213" width="24" height="24" rx="5" fill="url(#bar)" style="animation-delay:450ms"><title>2026-11 · 19</title></rect>
+<rect class="bar" x="454" y="192" width="24" height="45" rx="5" fill="url(#bar)" style="animation-delay:495ms"><title>2026-12 · 35</title></rect><text x="466" y="260" font-weight="400" font-size="18" fill="#d1d4f6" text-anchor="middle">Dec</text></g>
+<g transform="translate(536 0)"><rect width="520" height="342" rx="22" fill="url(#night)"/>
+<path d="M32 84H488" stroke="#4d497c"/>
+<g fill="#fff1d4" opacity=".75"><circle cx="473" cy="48" r="2"/><circle cx="402" cy="34" r="1.8"/><circle cx="374" cy="50" r="1.2"/></g>
+<path class="star" fill="#ffd3a8" d="M446 18q-2 11-12 12 10 2 12 12 2-10 12-12-10-1-12-12Z"/>
+<path d="M0 313h32v-6h12v6h29v-9h18v9h27v-5h19v5h35v-10h27v10h35v-8h16v8h26v-5h31v5h24v-9h21v9h30v-7h19v7h23v-5h36v5h50v7H0Z" fill="#6554a0" opacity=".48"/>
+<g fill="#111635"><path d="M0 316H520V320Q520 342 498 342H22Q0 342 0 320Z"/><path d="M427 319v-42h7v17h32v-17h7v42h-14v-9q0-6-9-10-9 4-9 10v9Zm-2-40q0-6 5.5-10 5.5 4 5.5 10Zm39 0q0-6 5.5-10 5.5 4 5.5 10Z" fill-rule="evenodd"/></g>
+<path d="M426 285h9m30 0h9m-48 6h9m30 0h9" stroke="#141638" stroke-width="3"/>
+<path class="water" d="M396 323h62m-26 6h52m-60 6h22M33 328h102m-62 6h32m197-9h28" stroke="#e994ac" stroke-width="2" stroke-linecap="round" opacity=".7"/><text x="30" y="39" font-weight="700" font-size="29" fill="#fff" text-anchor="start">Languages</text><text x="30" y="68" font-weight="400" font-size="20" fill="#c3c7f9" text-anchor="start">Public repos by primary language</text><circle cx="124" cy="190" r="71" transform="rotate(-90 124 190)" fill="none" stroke="#7ce6e1" stroke-width="21" stroke-dasharray="255.22859147235454 446.10615680975064" stroke-dashoffset="0"/><circle cx="244" cy="142" r="6.5" fill="#7ce6e1"/><text x="262" y="149" font-weight="500" font-size="22" fill="#f6f5ff" text-anchor="start">Python</text><text x="486" y="149" font-weight="700" font-size="23" fill="#7ce6e1" text-anchor="end">7</text><circle cx="124" cy="190" r="71" transform="rotate(-90 124 190)" fill="none" stroke="#b49aff" stroke-width="21" stroke-dasharray="143.7020522699169 446.10615680975064" stroke-dashoffset="-260.22859147235454"/><circle cx="244" cy="184" r="6.5" fill="#b49aff"/><text x="262" y="191" font-weight="500" font-size="22" fill="#f6f5ff" text-anchor="start">TypeScript</text><text x="486" y="191" font-weight="700" font-size="23" fill="#b49aff" text-anchor="end">4</text><circle cx="124" cy="190" r="71" transform="rotate(-90 124 190)" fill="none" stroke="#ffb598" stroke-width="21" stroke-dasharray="33.4579617607313 446.10615680975064" stroke-dashoffset="-408.9306437422714"/><circle cx="244" cy="226" r="6.5" fill="#ffb598"/><text x="262" y="233" font-weight="500" font-size="22" fill="#f6f5ff" text-anchor="start">JavaScript</text><text x="486" y="233" font-weight="700" font-size="23" fill="#ffb598" text-anchor="end">1</text><g transform="translate(124 190)"><circle class="orbit" r="92" fill="none" stroke="#a5e6ff" stroke-width="3" stroke-dasharray="17 561" stroke-linecap="round"/></g><text x="124" y="196" font-weight="700" font-size="39" fill="#fff" text-anchor="middle">12</text><text x="124" y="220" font-weight="400" font-size="19" fill="#c3c7f9" text-anchor="middle">repos</text></g>
+</svg>
