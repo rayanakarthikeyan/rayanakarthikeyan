@@ -10,8 +10,8 @@
 </p>
 
 <picture>
-  <source media="(max-width: 660px)" srcset="./assets/intro-mobile.svg">
-  <img width="100%" src="./assets/intro.svg" alt="Open to internships in applied AI, backend and full-stack engineering. I’m Karthikeyan, a computer science student at IIT Patna and KGRCET. I build AI tools that cite their sources and backend services that keep working on unreliable networks.">
+  <source media="(max-width: 660px)" srcset="./assets/paper-plane-intro-mobile.svg">
+  <img width="100%" src="./assets/paper-plane-intro.svg" alt="Open to internships in applied AI, backend and full-stack engineering. I’m Karthikeyan, a computer science student at IIT Patna and KGRCET. I build AI tools that cite their sources and backend services that keep working on unreliable networks.">
 </picture>
 
 <picture>
