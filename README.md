@@ -19,10 +19,19 @@
   <img width="100%" src="./assets/focus.svg" alt="Engineering focus">
 </picture>
 
+<a href="https://github.com/rayanakarthikeyan/damnlens-ai-agent">
 <picture>
-  <source media="(max-width: 660px)" srcset="./assets/engineering-mobile.svg">
-  <img width="100%" src="./assets/engineering.svg" alt="Applied AI checks extracted values against the source. Offline queues retry uploads without duplicates. Interfaces show whether a request succeeded and let users retry.">
+  <source media="(max-width: 660px)" srcset="./assets/damnlens-mobile.svg">
+  <img width="100%" src="./assets/damnlens.svg" alt="DamnLens — Python, FastAPI and RapidOCR. Turn scanned tables into Excel workbooks and review flagged values against the source page. Open the repository.">
 </picture>
+</a>
+
+<a href="https://github.com/rayanakarthikeyan/smartswipe">
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/smartswipe-mobile.svg">
+  <img width="100%" src="./assets/smartswipe.svg" alt="SmartSwipe — Next.js, TypeScript and Gemini. Play trivia and puzzles and trace trivia answers to their Wikipedia sources. Open the repository.">
+</picture>
+</a>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/toolkit-mobile.svg">

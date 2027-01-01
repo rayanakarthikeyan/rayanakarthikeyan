@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244" font-family="Arial,Helvetica,sans-serif">
+<title>DamnLens · Turn scanned tables into Excel workbooks. Check flagged values against the original page.</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0b1028"/><stop offset=".5" stop-color="#171439"/><stop offset="1" stop-color="#312360"/></linearGradient>
+<linearGradient id="accent" x2="1" y2=".4"><stop stop-color="#a3faff"/><stop offset="1" stop-color="#76ceff"/></linearGradient>
+<linearGradient id="violet" x2="1" y2=".7"><stop stop-color="#b292ff"/><stop offset="1" stop-color="#6153f5"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#8054f7" stop-opacity=".68"/><stop offset="1" stop-color="#6b42ee" stop-opacity="0"/></radialGradient>
+<clipPath id="bounds"><rect width="1120" height="244" rx="19"/></clipPath>
+<pattern id="dust" width="27" height="27" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#bcaaff" opacity=".28"/></pattern>
+<linearGradient id="page" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d1d9ff"/></linearGradient>
+</defs>
+<style>
+@keyframes twinkle{50%{opacity:.35}}
+@keyframes drift{50%{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:no-preference){.star{animation:twinkle 3.7s ease-in-out infinite}.bob{animation:drift 5s ease-in-out infinite}}
+@keyframes scan{0%,100%{transform:translateY(-23px)}48%,59%{transform:translateY(68px)}}
+@keyframes transfer{from{stroke-dashoffset:12}to{stroke-dashoffset:-110}}
+@keyframes fillRow{0%,9%,100%{opacity:.2}22%,84%{opacity:1}}
+@keyframes check{0%,47%,99%,100%{opacity:0;transform:scale(.5)}55%,91%{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:no-preference){
+.scan{animation:scan 6s ease-in-out infinite}.transfer{animation:transfer 3s ease-in-out infinite}
+.tick{transform-box:fill-box;transform-origin:center;animation:check 6s ease-out -3.5s infinite}
+.row0{animation:fillRow 6s ease-in-out -3.5s infinite}.row1{animation:fillRow 6s ease-in-out -2.96s infinite}.row2{animation:fillRow 6s ease-in-out -2.42s infinite}.row3{animation:fillRow 6s ease-in-out -1.88s infinite}}
+
+
+</style>
+<g clip-path="url(#bounds)">
+<rect width="1120" height="244" fill="url(#bg)"/>
+<rect x="0" y="0" width="1120" height="244" rx="0" fill="url(#dust)" opacity=".35"/><ellipse cx="901.9" cy="117.465" rx="307.5" ry="218.325" fill="url(#light)"/><g transform="translate(742 0) scale(0.615)"><ellipse transform="rotate(-24 258 198)" cx="258" cy="198" rx="310" ry="147" stroke="#a5a9ff" opacity="0.4" stroke-width="1.65" fill="none"/><ellipse transform="rotate(-24 258 198)" cx="258" cy="198" rx="343" ry="183" stroke="#a5a9ff" opacity="0.31000000000000005" stroke-width="1.65" fill="none"/><ellipse transform="rotate(-24 258 198)" cx="258" cy="198" rx="376" ry="219" stroke="#a5a9ff" opacity="0.22000000000000003" stroke-width="1.65" fill="none"/><g transform="translate(62 63) rotate(-9 96 127)"><g class="bob">
+<path d="M0 18Q0 0 18 0H142L193 51V235Q193 253 175 253H18Q0 253 0 235Z" fill="#160f47" transform="translate(-7 12)" opacity=".5"/>
+<path d="M0 18Q0 0 18 0H142L193 51V235Q193 253 175 253H18Q0 253 0 235Z" fill="url(#page)" stroke="#fff" stroke-width="2"/>
+<path d="M142 0V35Q142 51 158 51H193Z" fill="#a2a4ee"/>
+<rect x="19" y="22" width="59" height="29" rx="7" fill="#694be4" /><text x="29" y="43" fill="#fff" font-size="18" font-weight="600" >PDF</text>
+<path d="M21 74H123M21 88H89" stroke="#8a92c6" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="110" width="154" height="119" rx="5" fill="#f8faff" stroke="#a2a4da" stroke-width="2"/>
+<rect x="20" y="110" width="154" height="22" rx="4" fill="#8881d8" />
+<path d="M20 156h154M20 180h154M20 204h154M83 110v119m43-119v119" stroke="#a7a7da" stroke-width="1.6"/>
+<path d="M30 144h36m28 0h18m25 0h24" stroke="#8080b8" stroke-width="4.7" stroke-linecap="round"/><path d="M30 168h36m28 0h18m25 0h24" stroke="#8080b8" stroke-width="4.7" stroke-linecap="round"/><path d="M30 192h36m28 0h18m25 0h24" stroke="#8080b8" stroke-width="4.7" stroke-linecap="round"/><path d="M30 216h36m28 0h18m25 0h24" stroke="#8080b8" stroke-width="4.7" stroke-linecap="round"/>
+<g class="scan">
+<rect x="14" y="131" width="166" height="26" rx="5" fill="#25edff" fill-opacity=".36" stroke="#0388af" stroke-width="2"/>
+<rect x="-10" y="152" width="213" height="8" rx="4" fill="#17bff4" /><rect x="-12" y="154" width="217" height="4" rx="2" fill="#a1ffff" />
+</g></g></g><path d="M244 137C340 137 282 72 378 72V140" fill="none" stroke="#a9d8ff" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+<path class="transfer" pathLength="100" d="M244 137C340 137 282 72 378 72V140" fill="none" stroke="#88fff3" stroke-width="5" stroke-dasharray="12 110" stroke-linecap="round"/><g transform="translate(247 141) rotate(6 106 88)">
+<rect x="-4" y="11" width="213" height="177" rx="19" fill="#0e0c38" opacity=".48"/>
+<rect x="0" y="0" width="213" height="177" rx="17" fill="#15264e" stroke="#a9f8ff" stroke-width="2.6"/>
+<path d="M1 39V18Q1 1 17 1H196Q212 1 212 18V39Z" fill="#245578"/>
+<g fill="#89f3f6"><circle cx="20" cy="20" r="4"/><circle cx="33" cy="20" r="4" opacity=".55"/></g>
+<text x="139" y="26" fill="#cafefa" font-size="17" font-weight="700" letter-spacing="1.2">XLSX</text>
+<path d="M14 76H198M14 105H198M14 134H198M88 47V162M144 47V162" stroke="#6577ac" stroke-width="1.6"/>
+<g class="row0"><path d="M21 61h48M102 61h25M157 61h28" stroke="#a3bcee" stroke-width="6" stroke-linecap="round"/></g><g class="row1"><path d="M21 90h34M102 90h25M157 90h28" stroke="#88fff3" stroke-width="6" stroke-linecap="round"/></g><g class="row2"><path d="M21 119h53M102 119h25M157 119h28" stroke="#a3bcee" stroke-width="6" stroke-linecap="round"/></g><g class="row3"><path d="M21 148h42M102 148h25M157 148h28" stroke="#a3bcee" stroke-width="6" stroke-linecap="round"/></g>
+<rect x="91" y="78" width="50" height="25" rx="4" fill="#83f8e8" fill-opacity=".16" stroke="#80fff1" stroke-width="2"/>
+<g class="tick"><circle cx="186" cy="158" r="33" fill="#69f3e4" stroke="#232450" stroke-width="6"/><path d="M172 158l10 10 19-21" fill="none" stroke="#123554" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g></g><path class="star" transform="translate(421 78) scale(1.1)" fill="#bcffef" d="M0-16Q2-2 14 0Q2 2 0 16Q-2 2-14 0Q-2-2 0-16Z"/><path class="star" transform="translate(42 206) scale(0.68)" fill="#bcffef" d="M0-16Q2-2 14 0Q2 2 0 16Q-2 2-14 0Q-2-2 0-16Z"/><path class="star" transform="translate(184 342) scale(0.9)" fill="#d4c7ff" d="M0-16Q2-2 14 0Q2 2 0 16Q-2 2-14 0Q-2-2 0-16Z"/><path class="star" transform="translate(459 120) scale(0.5)" fill="#bcffef" d="M0-16Q2-2 14 0Q2 2 0 16Q-2 2-14 0Q-2-2 0-16Z"/></g><g transform="translate(45 37) scale(0.82)"><path d="M2 12V3h12M2 29v10h12m18-36h12v10M32 39h12V29" stroke="#acccff" fill="none" stroke-width="4" stroke-linecap="round"/><path d="M17 12h11l6 9-6 9H17l-6-9Z" fill="url(#accent)"/><path d="M0 21h46" stroke="#5b94e0" stroke-width="2"/></g><text x="101" y="71" fill="#fbfbff" font-size="47" font-weight="700" letter-spacing="-1.8">DamnLens</text><g transform="translate(360 54) scale(.9)"><path d="M-10 10L10-10M-6-10H10V6" fill="none" stroke="#90f8ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g><text x="45" y="118" fill="#90f8ff" font-size="24" font-weight="600" letter-spacing=".35">Python   ·   FastAPI   ·   RapidOCR</text><text x="45" y="172" fill="#edefff" font-size="27" font-weight="400" >Turn scanned tables into Excel workbooks.</text><text x="45" y="208" fill="#edefff" font-size="27" font-weight="400" >Check flagged values against the original page.</text>
+</g>
+</svg>
