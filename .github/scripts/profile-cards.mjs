@@ -47,9 +47,11 @@ function contributions() {
   // The latest calendar day may still be in progress.
   const end = days.at(-1).count ? days.length - 1 : days.length - 2;
   for (let i = end; i >= 0 && days[i].count > 0; i--) streak++;
+  const points = [];
   const bars = series.map(([date,n],i) => {
     const x = 32 + i * 38;
-    const height = n ? Math.max(7,Math.round(85*n/maxValue)) : 2;
+    const height = n ? Math.max(7,Math.round(80*n/maxValue)) : 2;
+    points.push([x+14, 246-height]);
     const month = new Date(date+'-01T00:00:00Z').toLocaleString('en-US',{month:'short',timeZone:'UTC'});
     let windows = '';
     for (let row = 0; row < Math.floor((height-4)/9); row++) {
@@ -61,12 +63,19 @@ function contributions() {
     return `<g class="bar" style="animation-delay:${i*45}ms"><title>${date} · ${n}</title>
       <rect x="${x}" y="${246-height}" width="28" height="${height}" rx="2" fill="${n?'url(#bar)':'#605d90'}"/>
       <g class="star">${windows}</g></g>` +
-      (n ? label(x+14,239-height,n,16,'#e8edff',600,'middle') : '') +
+      (n ? '<rect x="'+(x-2)+'" y="'+(216-height)+'" width="33" height="21" rx="6" fill="#252358"/>'+label(x+14,232-height,n,16,'#f5f6ff',600,'middle') : '') +
       (i%3===0 || i===11 ? label(x+14,268,month,17,'#d1d4f6',400,'middle') : '');
   }).join('\n');
-  return background + label(30,39,'Contributions',29,'#fff',700) + label(30,68,'Past year · monthly activity',20,'#c3c7f9') +
+  // A single pass traces the monthly totals after the buildings rise.
+  const line = 'M'+points.map(p=>p.join(' ')).join(' L');
+  const trend = `<g class="trend" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="${line}" stroke="#87eada" stroke-opacity=".68" stroke-width="2.5"/>
+    <path class="trace" d="${line}" pathLength="100" stroke="#f2fffa" stroke-width="3.5" opacity="0"/>
+    ${points.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" stroke="#172644" stroke-width="1.5" fill="#96fcec"/>`).join('')}
+  </g>`;
+  return background + label(30,39,'Contributions',29,'#fff',700) + label(30,68,'Past year · monthly trend',20,'#c3c7f9') +
     label(30,123,total.toLocaleString('en-US'),43,'#85f5e6',700) +
-    label(488,119,active+' active days',21,'#edeaff',600,'end') + bars +
+    label(488,119,active+' active days',21,'#edeaff',600,'end') + bars + trend +
     label(30,299,'Current streak · '+streak+(streak===1?' day':' days'),20,'#ffe1b1',600);
 }
 function breakdown() {
@@ -94,11 +103,15 @@ for (const mobile of [true,false]) {
 <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#499dba"/><stop offset="1" stop-color="#6249ba"/></linearGradient>
 </defs>
 <style>
+@keyframes reveal{from{opacity:0}to{opacity:1}}
+@keyframes plot{0%{stroke-dashoffset:16;opacity:0}15%,80%{opacity:1}100%{stroke-dashoffset:-104;opacity:0}}
 @keyframes rise{from{transform:scaleY(.08)}to{transform:scaleY(1)}}
 @keyframes orbit{to{transform:rotate(360deg)}}
 @keyframes shine{0%,100%{opacity:.4}50%{opacity:1}}
 @keyframes reflect{from{transform:translateX(-6px);opacity:.35}to{transform:translateX(8px);opacity:.9}}
 @media(prefers-reduced-motion:no-preference){
+ .trend{animation:reveal .5s 1.3s ease-out backwards}
+ .trace{animation:plot 3s 1.8s ease-in-out both;stroke-dasharray:14 124}
  .bar{transform-box:fill-box;transform-origin:center bottom;animation:rise 850ms cubic-bezier(.2,.7,.2,1) backwards}
  .orbit{animation:orbit 15s linear infinite}
  .star{animation:shine 4s ease-in-out infinite}

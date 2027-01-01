@@ -19,7 +19,7 @@
 @keyframes drift{from{transform:translate(-7px,0)}to{transform:translate(8px,1px)}}
 @keyframes glide{0%,100%{transform:translate(-2px,2px) rotate(1.5deg)}50%{transform:translate(3px,-4px) rotate(-2deg)}}
 @keyframes trace{to{stroke-dashoffset:-20}}
-@media(prefers-reduced-motion:no-preference){.glide{transform-origin:76px 111px;animation:glide 5.6s ease-in-out infinite}.trail{animation:trace 2.8s linear infinite}.ring{animation:breathe 3.2s ease-out infinite}.s1,.s3{animation:star 3s ease-in-out infinite}.s3{animation-delay:-1.5s}.meteor{animation:shooting 8.5s ease-out infinite}.waves{animation:drift 4s ease-in-out infinite alternate}}
+@media(prefers-reduced-motion:no-preference){.glide{transform-origin:76px 111px;animation:glide 5.6s ease-in-out infinite}.trail{animation:trace 3.6s linear infinite}.ring{animation:breathe 3.2s ease-out infinite}.s1,.s3{animation:star 3s ease-in-out infinite}.s3{animation-delay:-1.5s}.meteor{animation:shooting 8.5s ease-out infinite}.waves{animation:drift 4s ease-in-out infinite alternate}}
 </style>
 <rect width="1120" height="296" rx="20" fill="url(#card)"/>
 <svg x="684" width="436" height="296"><rect width="100%" height="100%" fill="url(#tiles)" opacity=".21" mask="url(#veil)"/></svg>
@@ -34,7 +34,7 @@
 <path d="M146 151v-10m37 10v-10m-43 20h13m24 0h13m-50 8h13m24 0h13" stroke="#19173d" stroke-width="2.5"/>
 <path d="M153 180h25" stroke="#ffce9d" stroke-width="3" stroke-dasharray="2 3"/>
 <rect y="203" width="212" height="28" fill="#1c204a"/><path class="waves" d="M85 207h31m8 3h52m-23 5h24m-12 5h23M3 217h48m29-3h33m-8 7h21" stroke="#f4a79e" opacity=".7" stroke-width="2"/>
-<path class="trail" d="M-5 142Q22 172 53 138" fill="none" stroke="#e5fffa" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="3 7"/>
+<path d="M-5 142Q22 172 53 138" fill="none" stroke="#80ffe6" stroke-width="10" opacity=".12" stroke-linecap="round"/><path d="M-5 142Q22 172 53 138" fill="none" stroke="#80ffe6" stroke-width="5" opacity=".22" stroke-linecap="round"/><path class="trail" d="M-5 142Q22 172 53 138" fill="none" stroke="#e5fffa" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="3 7"/>
 <g transform="translate(-6 2)"><g class="glide">
   <path d="M32 106L118 77L98 143L76 130L61 143L60 119Z" fill="#38265f" opacity=".36" transform="translate(0 3)"/>
   <path d="M32 106L118 77L98 143L76 130L61 143L60 119Z" fill="#a2ecff" stroke="#d4fffa" stroke-width="1.2" stroke-linejoin="round"/>

@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://rayanakarthikeyan.vercel.app/"><img src="./assets/portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
   <a href="https://www.linkedin.com/in/rayanakarthikeyan"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;
-  <a href="https://github.com/rayanakarthikeyan?tab=repositories"><img src="./assets/code.svg" height="36" alt="Repositories"></a>
+  <a href="mailto:rayanakarthikeyan@gmail.com"><img src="./assets/email.svg" height="36" alt="Email Karthikeyan"></a>
 </p>
 
 <picture>
@@ -21,7 +21,7 @@
 
 <picture>
   <source media="(max-width: 660px)" srcset="./assets/engineering-mobile.svg">
-  <img width="100%" src="./assets/engineering.svg" alt="Applied AI for checking extracted values against the original page. Offline queues and safe retries to prevent duplicate records. React interfaces that help people recover from errors.">
+  <img width="100%" src="./assets/engineering.svg" alt="Applied AI checks extracted values against the source. Offline queues retry uploads without duplicates. Interfaces show whether a request succeeded and let users retry.">
 </picture>
 
 <picture>
@@ -41,7 +41,7 @@
 
 <picture>
   <source media="(max-width: 660px)" srcset="./assets/insights-mobile.svg">
-  <img width="100%" src="./assets/insights.svg" alt="Monthly GitHub contributions, current contribution streak and primary language percentages for public non-fork repositories with a detected language">
+  <img width="100%" src="./assets/insights.svg" alt="Monthly GitHub contribution trend, current contribution streak and primary language percentages for public non-fork repositories with a detected language">
 </picture>
 
 <a href="https://www.linkedin.com/in/rayanakarthikeyan">
