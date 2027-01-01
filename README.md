@@ -19,6 +19,11 @@
   <img width="100%" src="./assets/focus.svg" alt="Engineering focus">
 </picture>
 
+<picture>
+  <source media="(max-width: 660px)" srcset="./assets/engineering-mobile.svg">
+  <img width="100%" src="./assets/engineering.svg" alt="Applied AI checks extracted values against the source. Backend systems save data offline and retry uploads without duplicates. Full-stack interfaces show whether requests succeed and help users retry.">
+</picture>
+
 <a href="https://github.com/rayanakarthikeyan/damnlens-ai-agent">
 <picture>
   <source media="(max-width: 660px)" srcset="./assets/damnlens-mobile.svg">
